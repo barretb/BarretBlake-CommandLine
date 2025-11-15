@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PackAsTool>true</PackAsTool>
+		<ToolCommandName>barretblake</ToolCommandName>
+		<PackageOutputPath>./nupkg</PackageOutputPath>
+		<AssemblyVersion>1.0.1</AssemblyVersion>
+		<FileVersion>1.0.1</FileVersion>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<Title>Barret Blake Command Line</Title>
+		<Description>A command line tool to get information about Barret Blake</Description>
+		<Copyright>2025</Copyright>
+		<PackageProjectUrl>https://github.com/barretb/</PackageProjectUrl>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Spectre.Console" Version="0.53.0" />
+		<PackageReference Include="Spectre.Console.Cli" Version="0.53.0" />
+	</ItemGroup>
+
+
+</Project>
